@@ -46,7 +46,7 @@ export default function Home() {
               </div>
               <Button
                 asChild
-                className="mt-8 self-start bg-accent text-accent-foreground hover:bg-accent/90"
+                className="mt-8 self-start bg-primary text-primary-foreground hover:bg-primary/90"
                 size="lg"
               >
                 <Link href="/about">Explore</Link>
