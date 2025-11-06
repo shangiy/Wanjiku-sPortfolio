@@ -3,7 +3,6 @@ import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import Nav from '@/components/Nav';
-import Socials from '@/components/Socials';
 import AnimatedRoles from '@/components/AnimatedRoles';
 
 export default function Home() {
@@ -52,7 +51,6 @@ export default function Home() {
                 <Link href="/about">Explore</Link>
               </Button>
             </div>
-            <Socials />
           </div>
         </main>
         <div className="w-full md:w-1/2 md:h-screen">
