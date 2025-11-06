@@ -14,7 +14,7 @@ export default function Home() {
   return (
     <div className="overflow-y-auto">
       <div className="flex flex-col md:flex-row min-h-screen">
-        <main className="w-full md:w-1/2 bg-primary text-primary-foreground relative">
+        <main className="w-full md:w-2/3 bg-primary text-primary-foreground relative">
           <Nav />
           <div className="flex flex-col min-h-full p-8 sm:p-12 lg:p-16">
             <div className="flex-grow flex flex-col justify-center my-12 md:my-0 py-24">
@@ -53,7 +53,7 @@ export default function Home() {
             </div>
           </div>
         </main>
-        <div className="w-full md:w-1/2 md:h-screen">
+        <div className="w-full md:w-1/3 md:h-screen">
           {heroImage && (
             <Image
               src={heroImage.imageUrl}
