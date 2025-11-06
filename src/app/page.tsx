@@ -6,7 +6,6 @@ import Nav from '@/components/Nav';
 import AnimatedRoles from '@/components/AnimatedRoles';
 
 export default function Home() {
-  const heroImage = PlaceHolderImages.find((img) => img.id === 'home-reading');
   const aboutImage = PlaceHolderImages.find(
     (img) => img.id === 'about-portrait'
   );
@@ -46,7 +45,7 @@ export default function Home() {
                 </div>
                 <Button
                   asChild
-                  className="mt-8 self-start bg-accent text-accent-foreground hover:bg-accent/90"
+                  className="mt-8 self-start bg-accent text-accent-foreground hover:bg-accent/90 rounded-none"
                   size="lg"
                 >
                   <Link href="/about">Explore</Link>
@@ -56,18 +55,15 @@ export default function Home() {
           </div>
           <div className="w-full md:w-1/3 relative">
             <div className="md:absolute md:inset-0 md:pl-8 lg:pl-12">
-               {heroImage && (
-                <div className="relative h-full w-full pb-[1rem] md:pb-0">
-                  <Image
-                    src={heroImage.imageUrl}
-                    alt={heroImage.description}
-                    fill
-                    className="object-cover h-full w-full"
-                    priority
-                    data-ai-hint={heroImage.imageHint}
-                  />
-                 </div>
-              )}
+              <div className="relative h-full w-full pb-[1rem] md:pb-0">
+                <Image
+                  src="/bookJournal.png"
+                  alt="A journal with a pen on top of it."
+                  fill
+                  className="object-cover h-full w-full"
+                  priority
+                />
+              </div>
             </div>
           </div>
         </div>
