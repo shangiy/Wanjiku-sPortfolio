@@ -2,10 +2,7 @@ import Link from 'next/link';
 
 export default function Nav() {
   return (
-    <header className="flex justify-between items-center">
-      <Link href="/" className="font-headline text-2xl text-primary-foreground hover:text-primary-foreground/80 transition-colors">
-        Wanjiku's Quill
-      </Link>
+    <header className="flex justify-end items-center">
       <nav className="flex items-center gap-4 sm:gap-6">
         <Link href="/" className="font-headline text-lg text-primary-foreground/80 hover:text-primary-foreground hover:scale-110 transition-all">
           Home
