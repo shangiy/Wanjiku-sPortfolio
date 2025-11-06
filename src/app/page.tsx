@@ -24,7 +24,7 @@ export default function Home() {
               <div className="font-headline text-4xl sm:text-5xl lg:text-6xl leading-tight mt-2 flex items-center">
                 I am a&nbsp;
                 <AnimatedRoles
-                  roles={['Social Media Manager', 'Art Curator', 'Writer']}
+                  roles={['Writer', 'Art Curator', 'Social Media Manager']}
                 />
               </div>
               <div className="mt-8 max-w-prose text-lg text-primary-foreground/80 space-y-4">
