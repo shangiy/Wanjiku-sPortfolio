@@ -1,10 +1,10 @@
 {
   "placeholderImages": [
     {
-      "id": "home-portrait",
-      "description": "A portrait of a woman in a creative setting.",
-      "imageUrl": "https://images.unsplash.com/photo-1580489944761-15a19d654956?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx3b21hbiUyMHBvcnRyYWl0fGVufDB8fHx8MTc2MjMzOTU2MHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "woman portrait"
+      "id": "home-reading",
+      "description": "An open book with flowers resting on its pages, set against a tranquil lake backdrop.",
+      "imageUrl": "https://images.unsplash.com/photo-1495446815901-a7297e633e8d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxyZWFkaW5nJTIwYm9va3xlbnwwfHx8fDE3NjI0NDg0MjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "reading book"
     },
     {
       "id": "about-portrait",
