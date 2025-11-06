@@ -7,13 +7,16 @@ export default function Nav() {
         Wanjiku's Quill
       </Link>
       <nav className="flex items-center gap-4 sm:gap-6">
-        <Link href="/about" className="text-sm font-semibold uppercase tracking-wider text-primary-foreground/70 hover:text-primary-foreground transition-colors">
+        <Link href="/" className="font-headline text-lg text-primary-foreground/80 hover:text-primary-foreground hover:scale-110 transition-all">
+          Home
+        </Link>
+        <Link href="/about" className="font-headline text-lg text-primary-foreground/80 hover:text-primary-foreground hover:scale-110 transition-all">
           About
         </Link>
-        <Link href="/blog" className="text-sm font-semibold uppercase tracking-wider text-primary-foreground/70 hover:text-primary-foreground transition-colors">
-          Blog
+        <Link href="/blog" className="font-headline text-lg text-primary-foreground/80 hover:text-primary-foreground hover:scale-110 transition-all">
+          My Blog
         </Link>
-        <Link href="/contact" className="text-sm font-semibold uppercase tracking-wider text-primary-foreground/70 hover:text-primary-foreground transition-colors">
+        <Link href="/contact" className="font-headline text-lg text-primary-foreground/80 hover:text-primary-foreground hover:scale-110 transition-all">
           Contact
         </Link>
       </nav>
