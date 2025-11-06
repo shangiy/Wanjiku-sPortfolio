@@ -11,9 +11,9 @@ export default function Home() {
 
   return (
     <div className="flex flex-col md:flex-row min-h-screen overflow-y-auto">
-      <main className="w-full md:w-1/2 bg-primary text-primary-foreground">
+      <main className="w-full md:w-1/2 bg-primary text-primary-foreground relative">
+        <Nav />
         <div className="flex flex-col min-h-full p-8 sm:p-12 lg:p-16">
-          <Nav />
           <div className="flex-grow flex flex-col justify-center my-12 md:my-0 py-24">
             <h1 className="font-headline text-4xl sm:text-5xl lg:text-6xl leading-tight">
               Hi, My name is Wanjiku.

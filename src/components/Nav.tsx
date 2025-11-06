@@ -2,8 +2,8 @@ import Link from 'next/link';
 
 export default function Nav() {
   return (
-    <header className="flex justify-end items-center">
-      <nav className="flex items-center gap-4 sm:gap-6">
+    <header className="absolute top-0 right-0 p-8 sm:p-12 lg:p-16 w-full">
+      <nav className="flex flex-wrap justify-end items-center gap-4 sm:gap-6">
         <Link href="/" className="font-headline text-lg text-primary-foreground/80 hover:text-primary-foreground hover:scale-110 transition-all">
           Home
         </Link>
