@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import Link from 'next/link';
 import { Mail, MapPin, Facebook, Twitter, Instagram, Linkedin } from 'lucide-react';
 
@@ -8,7 +9,13 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
           {/* Column 1: Bio */}
           <div className="space-y-4">
-            <h3 className="font-headline text-2xl text-white">Wanjiku</h3>
+            <Image
+              src="/logo1.png"
+              alt="Wanjiku's Quill Logo"
+              width={150}
+              height={50}
+              className="object-contain"
+            />
             <p className="max-w-xs">
               A passionate storyteller, art curator, and writer dedicated to
               exploring the intersections of nature, art, and the human spirit.
