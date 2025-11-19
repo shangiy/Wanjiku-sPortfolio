@@ -15,7 +15,7 @@
     {
       "id": "contact-portrait",
       "description": "A vintage telephone on a wooden desk.",
-      "imageUrl": "https://images.unsplash.com/photo-1571079570759-8b8800f7c412?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx2aW50YWdlJTIwdGVsZXBob25lfGVufDB8fHx8MTc2MjQzODY3Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1571079570759-8b8800f7c412?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx2aW50YWdlJTIwdGVsZXBob25lfGVufDB8fHx8fDE3NjI0Mzg2NzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "vintage telephone"
     },
     {
@@ -69,26 +69,26 @@
     {
       "id": "art-1",
       "description": "A vibrant abstract painting with bold strokes.",
-      "imageUrl": "https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMHBhaW50aW5nfGVufDB8fHx8MTcyNTg0NDg0NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMHBhaW50aW5nfGVufDB8fHx8MTcyNTg0NDg0NHww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "abstract painting"
     },
     {
       "id": "art-2",
       "description": "A classic renaissance painting of angels in the clouds.",
-      "imageUrl": "https://images.unsplash.com/photo-1549887534-1541e9326642?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxyZW5haXNzYW5jZSUyMHBhaW50aW5nfGVufDB8fHx8MTcyNTg0NDg5Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1549887534-1541e9326642?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxyZW5haXNzYW5jZSUyMHBhaW50aW5nfGVufDB8fHx8MTcyNTg0NDg5Nnww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "renaissance painting"
     },
     {
       "id": "art-3",
       "description": "A sleek modern sculpture in a minimalist room.",
-      "imageUrl": "https://images.unsplash.com/photo-1507914041792-749449a7a6a4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBzY3VscHR1cmV8ZW58MHx8fHwxNzI1ODQ0OTMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1507914041792-749449a7a6a4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBzY3VscHR1cmV8ZW58MHx8fHwxNzI1ODQ0OTMxfDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "modern sculpture"
     },
     {
       "id": "stats-bg",
       "description": "A dark, starry night sky, perfect for a background.",
-      "imageUrl": "https://images.unsplash.com/photo-1506443432602-ac2fcd6f54e0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzdGFycnklMjBuaWdodCUyMHNreXxlbnwwfHx8fDE3MjU5MjA0OTR8MA&ixlib=rb-4.1.0&q=80&w=1920",
-      "imageHint": "starry night"
+      "imageUrl": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwYXJhbGxheCUyMGJhY2tncm91bmR8ZW58MHx8fHwxNzI1OTIxODAyfDA&ixlib=rb-4.1.0&q=80&w=1920",
+      "imageHint": "parallax background"
     }
   ]
 }
