@@ -1,20 +1,43 @@
 "use client";
 
+import * as React from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import {
   Carousel,
   CarouselContent,
   CarouselItem,
-  CarouselNext,
-  CarouselPrevious,
+  type CarouselApi,
 } from '@/components/ui/carousel';
 import { Card, CardContent } from '@/components/ui/card';
 import { artCurationWork } from '@/lib/data-featured';
+import { cn } from '@/lib/utils';
 
 export function ArtCurationCarousel() {
+  const [api, setApi] = React.useState<CarouselApi>();
+  const [current, setCurrent] = React.useState(0);
+  const [count, setCount] = React.useState(0);
+
+  React.useEffect(() => {
+    if (!api) {
+      return;
+    }
+
+    setCount(api.scrollSnapList().length);
+    setCurrent(api.selectedScrollSnap());
+
+    api.on('select', () => {
+      setCurrent(api.selectedScrollSnap());
+    });
+  }, [api]);
+
+  const scrollTo = (index: number) => {
+    api?.scrollTo(index);
+  };
+
   return (
     <Carousel
+      setApi={setApi}
       opts={{
         align: 'start',
         loop: true,
@@ -47,9 +70,18 @@ export function ArtCurationCarousel() {
           </CarouselItem>
         ))}
       </CarouselContent>
-      <div className="mt-8 flex justify-end gap-2">
-        <CarouselPrevious className="static -translate-y-0 text-white" />
-        <CarouselNext className="static -translate-y-0 text-white" />
+      <div className="flex justify-end items-center gap-2 mt-8">
+        {Array.from({ length: count }).map((_, i) => (
+          <button
+            key={i}
+            onClick={() => scrollTo(i)}
+            className={cn(
+              'h-2 w-2 rounded-full transition-colors',
+              i === current ? 'bg-white' : 'bg-white/50 hover:bg-white/75'
+            )}
+            aria-label={`Go to slide ${i + 1}`}
+          />
+        ))}
       </div>
     </Carousel>
   );
