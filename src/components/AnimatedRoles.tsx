@@ -25,7 +25,7 @@ export default function AnimatedRoles({ roles }: AnimatedRolesProps) {
   }, [roles.length]);
 
   return (
-    <div className="relative h-16 sm:h-20 lg:h-24 overflow-hidden">
+    <div className="relative h-16 sm:h-20 lg:h-24 overflow-hidden ml-4">
       <div
         key={currentRoleIndex}
         className={cn('absolute inset-0 text-white/80', animationClass)}

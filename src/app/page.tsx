@@ -13,9 +13,9 @@ export default function Home() {
     <div className="overflow-x-hidden">
       <div className="flex flex-col lg:flex-row min-h-screen">
         <div className="w-full lg:w-1/2 bg-primary text-primary-foreground">
-          <div className="flex flex-col min-h-screen p-8 sm:p-12 lg:p-16 ">
+          <div className="flex flex-col min-h-full p-8 sm:p-12 lg:p-16 ">
             <Nav />
-            <div className="flex-grow flex flex-col justify-center my-12 md:my-0 pt-24">
+            <div className="flex-grow flex flex-col justify-center my-12 md:my-0">
               <h1 className="font-headline text-3xl sm:text-5xl lg:text-6xl leading-tight ">
                 Hi, My name is Wanjiku.
               </h1>
