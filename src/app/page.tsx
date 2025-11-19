@@ -133,7 +133,7 @@ export default function Home() {
       </section>
       <section className="bg-background py-16 sm:py-24 lg:py-32">
         <div className="flex justify-end">
-          <div className="w-full md:w-3/4 bg-primary text-primary-foreground p-8 sm:p-12 lg:p-16 rounded-tl-3xl">
+          <div className="w-full md:w-3/4 bg-primary text-primary-foreground p-8 sm:p-12 lg:p-16 rounded-tl-3xl rounded-bl-3xl">
             <h2 className="font-headline text-3xl sm:text-4xl">
               MY ART CURATION
             </h2>
