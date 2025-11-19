@@ -98,7 +98,7 @@ export default function Home() {
                   nature's beauty, channels the quiet strength of universal
                   energy, and captures the soulful rhythms that connect us all.
                   Her writing is a gentle invitation to pause, breathe, and
-                  rediscover the magic woven into everyday life.
+                  rediscover the magic woven into every-day life.
                 </p>
                 <p>
                   Beyond the page, Wanjiku carries an effortless sense of style
@@ -134,14 +134,16 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="bg-primary text-primary-foreground py-16 sm:py-24 lg:py-32">
-        <div className="container mx-auto px-4">
-           <h2 className="font-headline text-3xl sm:text-4xl uppercase">
-            Featured Work
-          </h2>
-        </div>
-        <div className='mt-12'>
-          <FeaturedWorkCarousel />
+      <section className="bg-background py-16 sm:py-24 lg:py-32">
+        <div className="flex justify-start">
+          <div className="w-full md:w-3/4 bg-primary text-primary-foreground p-8 sm:p-12 lg:p-16 rounded-tr-3xl">
+             <h2 className="font-headline text-3xl sm:text-4xl uppercase">
+              FROM MY BLOG
+            </h2>
+            <div className='mt-12'>
+              <FeaturedWorkCarousel />
+            </div>
+          </div>
         </div>
       </section>
        <section className="bg-background py-16 sm:py-24 lg:py-32">
