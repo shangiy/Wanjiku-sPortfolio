@@ -29,12 +29,11 @@ export default function Home() {
   return (
     <div className="overflow-x-hidden">
       <div className="relative min-h-screen bg-primary text-primary-foreground">
-        <Nav />
         <div className="flex flex-col md:flex-row min-h-screen">
-          <div className="w-full md:w-2/3 flex items-center">
-            <div className="flex flex-col min-h-full p-8 sm:p-12 lg:p-16">
-              <div className="flex-grow flex flex-col justify-center my-12 md:my-0 py-24">
-                <h1 className="font-headline text-4xl sm:text-5xl lg:text-6xl leading-tight">
+          <div className="w-full md:w-1/2 flex flex-col p-8 sm:p-12 lg:p-16">
+            <Nav />
+            <div className="flex-grow flex flex-col justify-center my-12 md:my-0">
+               <h1 className="font-headline text-4xl sm:text-5xl lg:text-6xl leading-tight">
                   Hi, My name is Wanjiku.
                 </h1>
                 <div className="font-headline text-4xl sm:text-5xl lg:text-6xl leading-tight mt-2 flex items-center">
@@ -66,14 +65,13 @@ export default function Home() {
                 >
                   <Link href="/about">Explore</Link>
                 </Button>
-              </div>
             </div>
           </div>
-          <div className="w-full md:w-1/3 relative">
+          <div className="w-full md:w-1/2 relative">
             <div className="md:absolute md:inset-0 md:pl-8 lg:pl-12">
-              <div className="relative h-full w-full pb-[0.5cm] md:pb-0">
+              <div className="relative h-full w-full pb-[0.75cm] md:pb-0">
                 <Image
-                  src="/bookJournal.png"
+                  src="/landingpage.png"
                   alt="A journal with a pen on top of it."
                   fill
                   className="object-cover h-full w-full"
