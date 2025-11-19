@@ -58,7 +58,7 @@ export default function Home() {
           <div className="absolute top-0 right-0 h-full w-full lg:w-1/2">
             <div className="relative h-full w-full">
               <Image
-                src="/wanjiku.png"
+                src="/Wanjiku.png"
                 alt="A portrait of Wanjiku"
                 fill
                 className="object-cover h-full w-full"
