@@ -15,31 +15,31 @@
     {
       "id": "contact-portrait",
       "description": "A vintage telephone on a wooden desk.",
-      "imageUrl": "https://images.unsplash.com/photo-1571079570759-8b8800f7c412?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx2aW50YWdlJTIwdGVsZXBob25lfGVufDB8fHx8fDE3NjI0Mzg2NzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1571079570759-8b8800f7c412?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx2aW50YWdlJTIwdGVsZXBob25lfGVufDB8fHx8fDE3NjI0Mzg2NzJ8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "vintage telephone"
     },
     {
       "id": "blog-1",
       "description": "A person writing at a desk with art supplies.",
-      "imageUrl": "https://images.unsplash.com/photo-1502465771179-51f3535da42c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx3cml0aW5nJTIwZGVza3xlbnwwfHx8fDE3NjIzOTQ2Mzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1502465771179-51f3535da42c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx3cml0aW5nJTIwZGVza3xlbnwwfHx8fDE3NjIzOTQ2Mzd8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "writing desk"
     },
     {
       "id": "blog-2",
       "description": "A person scrolling on a phone showing social media.",
-      "imageUrl": "https://images.unsplash.com/photo-1724862936518-ae7fcfc052c1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzb2NpYWwlMjBtZWRpYXxlbnwwfHx8fDE3NjI0NTIzNTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1724862936518-ae7fcfc052c1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzb2NpYWwlMjBtZWRpYXxlbnwwfHx8fDE3NjI0NTIzNTl8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "social media"
     },
     {
       "id": "blog-3",
       "description": "A person reading a book in a cozy chair.",
-      "imageUrl": "https://images.unsplash.com/photo-1608499500238-1536c6dd482f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxyZWFkaW5nJTIwYm9va3xlbnwwfHx8fDE3NjI0NTA5NzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1608499500238-1536c6dd482f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxyZWFkaW5nJTIwYm9va3xlbnwwfHx8fDE3NjI0NTA5NzF8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "reading book"
     },
     {
       "id": "blog-4",
       "description": "An interior view of a modern art gallery.",
-      "imageUrl": "https://images.unsplash.com/photo-1606819717115-9159c900370b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhcnQlMjBnYWxsZXJ5fGVufDB8fHx8MTc2MjM5MTkxNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1606819717115-9159c900370b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhcnQlMjBnYWxsZXJ5fGVufDB8fHx8MTc2MjM5MTkxNXww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "art gallery"
     },
     {
@@ -83,12 +83,6 @@
       "description": "A sleek modern sculpture in a minimalist room.",
       "imageUrl": "https://images.unsplash.com/photo-1507914041792-749449a7a6a4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBzY3VscHR1cmV8ZW58MHx8fHwxNzI1ODQ0OTMxfDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "modern sculpture"
-    },
-    {
-      "id": "stats-bg",
-      "description": "A dark, starry night sky with a parallax effect.",
-      "imageUrl": "https://images.unsplash.com/photo-1462331940025-496dfbfc7564?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwYXJhbGxheCUyMHNwYWNlfGVufDB8fHx8MTcyNjI4MTM3N3ww&ixlib=rb-4.1.0&q=80&w=1920",
-      "imageHint": "parallax space"
     }
   ]
 }
