@@ -5,15 +5,7 @@ import { PlaceHolderImages } from '@/lib/placeholder-images';
 import Nav from '@/components/Nav';
 import AnimatedRoles from '@/components/AnimatedRoles';
 import { blogPosts } from '@/lib/data';
-import {
-  Carousel,
-  CarouselContent,
-  CarouselItem,
-  CarouselNext,
-  CarouselPrevious,
-} from '@/components/ui/carousel';
 import { Leaf, Sparkles, Gem } from 'lucide-react';
-import { Card, CardContent } from '@/components/ui/card';
 import { FeaturedWorkCarousel } from '@/components/FeaturedWorkCarousel';
 import { ArtCurationCarousel } from '@/components/ArtCurationCarousel';
 
@@ -46,7 +38,7 @@ export default function Home() {
                   Hi, My name is Wanjiku.
                 </h1>
                 <div className="font-headline text-4xl sm:text-5xl lg:text-6xl leading-tight mt-2 flex items-center">
-                  I am a&nbsp;
+                  I am a 
                   <AnimatedRoles
                     roles={['Writer', 'Art Curator', 'Social Media Manager']}
                   />
@@ -142,59 +134,6 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="bg-primary text-primary-foreground py-16 sm:py-24 lg:py-32">
-        <div className="container mx-auto px-4">
-          <h2 className="font-headline text-3xl sm:text-4xl">
-            FROM MY BLOG
-          </h2>
-          <Carousel
-            opts={{
-              align: 'start',
-              loop: true,
-            }}
-            className="w-full mt-12"
-          >
-            <CarouselContent>
-              {featuredPosts.map((post) => (
-                <CarouselItem
-                  key={post.id}
-                  className="md:basis-1/2 lg:basis-1/3"
-                >
-                  <Card className="relative h-[400px] bg-transparent border-none text-white overflow-hidden group">
-                    <Image
-                      src={post.imageUrl}
-                      alt={post.title}
-                      fill
-                      className="object-cover transition-transform duration-500 group-hover:scale-105"
-                      data-ai-hint={post.imageHint}
-                    />
-                    <div className="absolute inset-0 bg-black/50" />
-                    <CardContent className="relative z-10 flex flex-col justify-between h-full p-6">
-                      <div>
-                        <post.Icon className="w-6 h-6 mb-2 text-white/80" />
-                        <h3 className="font-headline text-2xl leading-tight">
-                          {post.title}
-                        </h3>
-                        <p className="mt-2 text-sm text-white/80 line-clamp-4">
-                          {post.excerpt}
-                        </p>
-                      </div>
-                      <Link
-                        href={`/blog/${post.slug}`}
-                        className="font-headline text-lg self-start"
-                      >
-                        Read
-                      </Link>
-                    </CardContent>
-                  </Card>
-                </CarouselItem>
-              ))}
-            </CarouselContent>
-            <CarouselPrevious className="text-white -left-4" />
-            <CarouselNext className="text-white -right-4" />
-          </Carousel>
-        </div>
-      </section>
       <section className="bg-primary text-primary-foreground py-16 sm:py-24 lg:py-32">
         <div className="container mx-auto px-4">
            <h2 className="font-headline text-3xl sm:text-4xl uppercase">
