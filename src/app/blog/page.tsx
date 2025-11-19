@@ -1,3 +1,4 @@
+'use client';
 import Link from 'next/link';
 import { blogPosts, type BlogPost } from '@/lib/data';
 import BlogPostCard from '@/components/blog/BlogPostCard';

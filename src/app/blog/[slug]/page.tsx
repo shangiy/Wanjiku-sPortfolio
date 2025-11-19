@@ -1,35 +1,13 @@
-import { notFound } from 'next/navigation';
+'use client';
+import { notFound, usePathname } from 'next/navigation';
 import Image from 'next/image';
 import { blogPosts } from '@/lib/data';
-import type { Metadata } from 'next';
 import Nav from '@/components/Nav';
-import Socials from '@/components/Socials';
 import Footer from '@/components/Footer';
 
 type Props = {
   params: { slug: string };
 };
-
-export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const post = blogPosts.find((p) => p.slug === params.slug);
-
-  if (!post) {
-    return {
-      title: 'Post Not Found',
-    };
-  }
-
-  return {
-    title: `${post.title} | Wanjiku's Quill`,
-    description: post.excerpt,
-  };
-}
-
-export function generateStaticParams() {
-  return blogPosts.map((post) => ({
-    slug: post.slug,
-  }));
-}
 
 export default function BlogPostPage({ params }: Props) {
   const post = blogPosts.find((p) => p.slug === params.slug);
