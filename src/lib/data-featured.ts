@@ -49,5 +49,34 @@ const featuredWork: FeaturedWork[] = [
   },
 ];
 
-export { featuredWork };
-export type { FeaturedWork };
+type ArtCuration = {
+  id: string;
+  title: string;
+  imageUrl: string;
+  imageHint: string;
+};
+
+const artCurationWork: ArtCuration[] = [
+  {
+    id: '1',
+    title: 'Abstract Strokes',
+    imageUrl: PlaceHolderImages.find((img) => img.id === 'art-1')?.imageUrl ?? '',
+    imageHint: 'abstract painting',
+  },
+  {
+    id: '2',
+    title: 'Renaissance Heavens',
+    imageUrl: PlaceHolderImages.find((img) => img.id === 'art-2')?.imageUrl ?? '',
+    imageHint: 'renaissance painting',
+  },
+  {
+    id: '3',
+    title: 'Modern Forms',
+    imageUrl: PlaceHolderImages.find((img) => img.id === 'art-3')?.imageUrl ?? '',
+    imageHint: 'modern sculpture',
+  },
+];
+
+
+export { featuredWork, artCurationWork };
+export type { FeaturedWork, ArtCuration };
