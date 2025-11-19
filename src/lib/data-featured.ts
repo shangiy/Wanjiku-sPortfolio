@@ -51,6 +51,7 @@ const featuredWork: FeaturedWork[] = [
 
 type ArtCuration = {
   id: string;
+  slug: string;
   title: string;
   imageUrl: string;
   imageHint: string;
@@ -59,21 +60,38 @@ type ArtCuration = {
 const artCurationWork: ArtCuration[] = [
   {
     id: '1',
+    slug: 'abstract-strokes',
     title: 'Abstract Strokes',
-    imageUrl: PlaceHolderImages.find((img) => img.id === 'art-1')?.imageUrl ?? '',
+    imageUrl: '/curator1.png',
     imageHint: 'abstract painting',
   },
   {
     id: '2',
+    slug: 'renaissance-heavens',
     title: 'Renaissance Heavens',
-    imageUrl: PlaceHolderImages.find((img) => img.id === 'art-2')?.imageUrl ?? '',
+    imageUrl: '/curator2.png',
     imageHint: 'renaissance painting',
   },
   {
     id: '3',
+    slug: 'modern-forms',
     title: 'Modern Forms',
-    imageUrl: PlaceHolderImages.find((img) => img.id === 'art-3')?.imageUrl ?? '',
+    imageUrl: '/curator3.png',
     imageHint: 'modern sculpture',
+  },
+  {
+    id: '4',
+    slug: 'city-in-color',
+    title: 'City in Color',
+    imageUrl: '/curator4.png',
+    imageHint: 'colorful city art',
+  },
+  {
+    id: '5',
+    slug: 'natures-canvas',
+    title: 'Natures Canvas',
+    imageUrl: '/curator5.png',
+    imageHint: 'nature landscape painting',
   },
 ];
 
