@@ -21,11 +21,11 @@ export default function Home() {
             <Nav />
 
             <div className="flex-grow flex flex-col justify-center mt-32 md:mt-48">
-              <h1 className="font-headline text-3xl sm:text-5xl lg:text-6xl leading-tight">
+              <h1 className="font-headline text-3xl sm:text-4xl lg:text-5xl leading-tight">
                 Hi, My name is Wanjiku.
               </h1>
 
-              <div className="font-headline text-3xl sm:text-5xl lg:text-6xl leading-tight mt-2 flex items-center">
+              <div className="font-headline text-3xl sm:text-4xl lg:text-5xl leading-tight mt-2 flex items-center">
                 I am a&nbsp;
                 <AnimatedRoles
                   roles={['Art Curator', 'Writer', 'Social Media Manager']}
