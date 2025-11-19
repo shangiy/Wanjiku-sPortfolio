@@ -70,7 +70,7 @@ export function ArtCurationCarousel() {
           </CarouselItem>
         ))}
       </CarouselContent>
-      <div className="flex justify-end items-center gap-2 mt-8">
+      <div className="flex justify-center items-center gap-2 mt-8">
         {Array.from({ length: count }).map((_, i) => (
           <button
             key={i}
