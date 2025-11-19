@@ -2,6 +2,7 @@ import { PlaceHolderImages } from './placeholder-images';
 
 type FeaturedWork = {
   id: string;
+  slug: string;
   title: string;
   excerpt: string;
   imageUrl: string;
@@ -13,6 +14,7 @@ type FeaturedWork = {
 const featuredWork: FeaturedWork[] = [
   {
     id: '1',
+    slug: 'the-renaissance-of-analog-art',
     title: 'The Language of Trees',
     excerpt: 'A tree holds a story—rooted in silence, whispered through leaves, and carried by the wind. Discover how nature speaks when we are quiet enough to listen.',
     imageUrl: PlaceHolderImages.find((img) => img.id === 'featured-1')?.imageUrl ?? '',
@@ -22,6 +24,7 @@ const featuredWork: FeaturedWork[] = [
   },
   {
     id: '2',
+    slug: 'crafting-compelling-social-narratives',
     title: 'The Soul of Style',
     excerpt: "Style isn't just fashion—it's the poetry of self-expression. Explore how what we wear becomes an extension of the soul, carrying stories beyond words.",
     imageUrl: PlaceHolderImages.find((img) => img.id === 'featured-2')?.imageUrl ?? '',
@@ -31,6 +34,7 @@ const featuredWork: FeaturedWork[] = [
   },
   {
     id: '3',
+    slug: 'the-art-of-the-written-word',
     title: 'Whispers of the Ancestors',
     excerpt: 'Connecting with our roots gives us wings. A reflection on heritage, memory, and how the past continually shapes our present.',
     imageUrl: PlaceHolderImages.find((img) => img.id === 'featured-3')?.imageUrl ?? '',
@@ -40,6 +44,7 @@ const featuredWork: FeaturedWork[] = [
   },
   {
     id: '4',
+    slug: 'curating-your-life-an-artistic-approach',
     title: 'Dancing with Universal Energy',
     excerpt: "What if the universe isn't distant, but alive within us—guiding, shaping, and flowing through our everyday choices? Step into a journey of alignment and inner awakening.",
     imageUrl: PlaceHolderImages.find((img) => img.id === 'featured-4')?.imageUrl ?? '',
