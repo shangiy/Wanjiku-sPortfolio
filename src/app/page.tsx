@@ -36,7 +36,7 @@ export default function Home() {
                 Hi, My name is Wanjiku.
               </h1>
 
-              <div className="font-headline text-3xl sm:text-4xl lg:text-5xl leading-tight mt-2 flex items-center">
+              <div className="font-headline text-3xl sm:text-4xl lg:text-5xl leading-tight mt-2 flex items-center flex-nowrap">
                 I am a&nbsp;
                 <AnimatedRoles
                   roles={['Art Curator', 'Writer', 'Social Media Manager']}
