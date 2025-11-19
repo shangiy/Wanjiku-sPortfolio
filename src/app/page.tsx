@@ -11,17 +11,27 @@ import Footer from '@/components/Footer';
 export default function Home() {
   return (
     <div className="min-h-screen overflow-x-hidden overflow-y-auto">
-      
       {/* HERO SECTION */}
-      <div className="flex flex-col lg:flex-row min-h-screen">
-        
-        {/* LEFT SIDE */}
-        <div className="w-full lg:w-1/2 bg-primary text-primary-foreground">
-          <div className="flex flex-col h-full p-8 sm:p-12 lg:p-16">
-            <Nav />
+      <div className="relative flex flex-col min-h-screen bg-primary text-primary-foreground">
+        {/* RIGHT IMAGE - Positioned absolutely */}
+        <div className="absolute top-0 right-0 h-full w-1/2 hidden lg:block">
+          <Image
+            src="/landingpage.png"
+            alt="An open book with flowers resting on its pages, set against a tranquil lake backdrop."
+            fill
+            className="object-cover"
+            priority
+            data-ai-hint="reading book lake"
+          />
+        </div>
 
-            <div className="flex-grow flex flex-col justify-center mt-32 md:mt-48">
-              <h1 className="font-headline text-3xl sm:text-4xl lg:text-5xl leading-tight">
+        {/* CONTENT */}
+        <div className="relative z-10 flex flex-col h-full p-8 sm:p-12 lg:p-16 lg:w-3/4">
+          <Nav />
+
+          <div className="flex-grow flex flex-col justify-center mt-32 md:mt-48">
+            <div className="lg:w-2/3">
+              <h1 className="font-headline text-3xl sm:text-5xl lg:text-6xl leading-tight">
                 Hi, My name is Wanjiku.
               </h1>
 
@@ -32,7 +42,7 @@ export default function Home() {
                 />
               </div>
 
-              <div className="mt-8 max-w-prose text-lg text-primary-foreground/80 space-y-4">
+              <div className="mt-8 max-w-prose text-lg text-primary-foreground/80 space-y-1">
                 <p>
                   Welcome to a space where words breathe, style speaks, and the
                   soul finds its reflection. Wanjiku writes with the rhythm of
@@ -59,19 +69,6 @@ export default function Home() {
             </div>
           </div>
         </div>
-
-        {/* RIGHT IMAGE */}
-        <div className="hidden lg:block lg:w-1/2 relative min-h-screen">
-          <Image
-            src="/landingpage.png"
-            alt="An open book with flowers resting on its pages, set against a tranquil lake backdrop."
-            fill
-            className="object-cover h-full w-full"
-            priority
-            data-ai-hint="reading book lake"
-          />
-        </div>
-
       </div>
 
       {/* ABOUT SECTION */}

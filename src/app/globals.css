@@ -2,21 +2,24 @@
 @tailwind components;
 @tailwind utilities;
 
+/* ------------------------------------------------
+   THEME VARIABLES
+------------------------------------------------ */
 @layer base {
   :root {
-    --background: 60 11% 95%; /* Off-white #F2F2F0 */
+    --background: 60 11% 95%;
     --foreground: 20 14.3% 4.1%;
     --card: 60 11% 100%;
     --card-foreground: 20 14.3% 4.1%;
     --popover: 60 11% 100%;
     --popover-foreground: 20 14.3% 4.1%;
-    --primary: 153 100% 10%; /* Custom Green #00321f */
-    --primary-foreground: 40 33% 95%; /* Whitish */
+    --primary: 153 100% 10%;
+    --primary-foreground: 40 33% 95%;
     --secondary: 60 4.8% 95.9%;
     --secondary-foreground: 24 9.8% 10%;
     --muted: 60 4.8% 95.9%;
     --muted-foreground: 25 5.3% 44.7%;
-    --accent: 102 21% 23%; /* New Green #31452a */
+    --accent: 102 21% 23%;
     --accent-foreground: 60 9.1% 97.8%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 60 9.1% 97.8%;
@@ -68,6 +71,10 @@
   }
 }
 
+/* ------------------------------------------------
+   EXTRA UTILITIES
+------------------------------------------------ */
+
 @layer utilities {
   @keyframes scroll {
     to {
@@ -76,6 +83,81 @@
   }
 
   .glow {
-    box-shadow: 0 0 10px 2px #9333ea, 0 0 20px 5px #9333ea, 0 0 40px 10px #9333ea, 0 0 80px 20px #9333ea;
+    box-shadow: 0 0 10px 2px #9333ea, 0 0 20px 5px #9333ea,
+      0 0 40px 10px #9333ea, 0 0 80px 20px #9333ea;
+  }
+
+  /* ------------------------------------------------
+     ANIMATION EFFECTS FOR ROLES
+  ------------------------------------------------ */
+
+  /* 1. Fade + Slide */
+  @keyframes fadeSlideIn {
+    0% { opacity: 0; transform: translateY(20px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes fadeSlideOut {
+    0% { opacity: 1; transform: translateY(0); }
+    100% { opacity: 0; transform: translateY(-20px); }
+  }
+  .fade-slide-in { animation: fadeSlideIn 0.5s ease forwards; }
+  .fade-slide-out { animation: fadeSlideOut 0.5s ease forwards; }
+
+  /* 2. 3D Flip */
+  @keyframes flipIn {
+    0% { opacity: 0; transform: rotateX(-90deg); }
+    100% { opacity: 1; transform: rotateX(0); }
+  }
+  @keyframes flipOut {
+    0% { opacity: 1; transform: rotateX(0); }
+    100% { opacity: 0; transform: rotateX(90deg); }
+  }
+  .flip-in { animation: flipIn 0.5s ease forwards; }
+  .flip-out { animation: flipOut 0.5s ease forwards; }
+
+  /* 3. Opacity Dissolve */
+  @keyframes dissolveIn {
+    0% { opacity: 0; }
+    100% { opacity: 1; }
+  }
+  @keyframes dissolveOut {
+    0% { opacity: 1; }
+    100% { opacity: 0; }
+  }
+  .dissolve-in { animation: dissolveIn 0.5s ease forwards; }
+  .dissolve-out { animation: dissolveOut 0.5s ease forwards; }
+
+  /* 4. Typewriter Effect */
+  .typewriter {
+    overflow: hidden;
+    white-space: nowrap;
+    border-right: 2px solid #fff;
+    animation: typing 1.5s steps(20), blink 0.7s infinite;
+  }
+
+  @keyframes typing {
+    from { width: 0; }
+    to { width: 100%; }
+  }
+
+  @keyframes blink {
+    50% { border-color: transparent; }
   }
 }
+  /* --------------------------------------------
+     PARALLAX BACKGROUND FOR ANIMATED STATS
+  -------------------------------------------- */
+
+  .parallax-bg {
+    background-image: url('/parrallax.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    /* Parallax effect */
+    background-attachment: fixed;
+
+    /* Fills the parent section */
+    width: 100%;
+    height: 100%;
+  }

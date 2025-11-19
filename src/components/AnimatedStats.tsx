@@ -1,8 +1,7 @@
 'use client';
 
-import { useState, useEffect, useRef } from 'react';
+import { useState, useEffect } from 'react';
 import { useInView } from 'react-intersection-observer';
-import Image from 'next/image';
 import { cn } from '@/lib/utils';
 
 const stats = [
@@ -14,36 +13,25 @@ const stats = [
 
 function AnimatedNumber({ value }: { value: number }) {
   const [currentValue, setCurrentValue] = useState(0);
-  const { ref, inView } = useInView({
-    triggerOnce: true,
-    threshold: 0.5,
-  });
+  const { ref, inView } = useInView({ triggerOnce: true, threshold: 0.5 });
 
   useEffect(() => {
-    if (inView) {
-      let start = 0;
-      const end = value;
-      if (start === end) return;
+    if (!inView) return;
 
-      const duration = 2000;
-      const startTime = performance.now();
+    const duration = 2000;
+    const startTime = performance.now();
 
-      const animate = (currentTime: number) => {
-        const elapsedTime = currentTime - startTime;
-        const progress = Math.min(elapsedTime / duration, 1);
-        const easedProgress = 1 - Math.pow(1 - progress, 3); // easeOutCubic
+    const animate = (currentTime: number) => {
+      const elapsedTime = currentTime - startTime;
+      const progress = Math.min(elapsedTime / duration, 1);
+      const easedProgress = 1 - Math.pow(1 - progress, 3); // easeOutCubic
 
-        setCurrentValue(Math.floor(easedProgress * (end - start) + start));
+      setCurrentValue(Math.floor(easedProgress * value));
 
-        if (progress < 1) {
-          requestAnimationFrame(animate);
-        } else {
-          setCurrentValue(end);
-        }
-      };
+      if (progress < 1) requestAnimationFrame(animate);
+    };
 
-      requestAnimationFrame(animate);
-    }
+    requestAnimationFrame(animate);
   }, [inView, value]);
 
   return (
@@ -54,30 +42,15 @@ function AnimatedNumber({ value }: { value: number }) {
 }
 
 export function AnimatedStats() {
-  const [scrollY, setScrollY] = useState(0);
-
-  useEffect(() => {
-    const handleScroll = () => {
-      setScrollY(window.scrollY);
-    };
-    window.addEventListener('scroll', handleScroll);
-    return () => {
-      window.removeEventListener('scroll', handleScroll);
-    };
-  }, []);
-
   return (
-    <section className="relative h-[400px] overflow-hidden bg-black text-white">
-      <Image
-        src="/parrallax.png"
-        alt="A dark, starry night sky"
-        fill
-        className="object-cover"
-        style={{ transform: `translateY(${scrollY * 0.2}px)` }}
-        data-ai-hint="parallax space"
-        priority
-      />
-      <div className="absolute inset-0 bg-black/50" />
+    <section className="relative h-[400px] overflow-hidden text-white">
+      {/* PARALLAX BACKGROUND */}
+      <div className="absolute inset-0 parallax-bg" />
+
+      {/* Optional semi-transparent overlay */}
+      <div className="absolute inset-0 bg-black/30" />
+
+      {/* Stats Content */}
       <div className="relative z-10 flex h-full items-center justify-center">
         <div className="container mx-auto px-4">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
