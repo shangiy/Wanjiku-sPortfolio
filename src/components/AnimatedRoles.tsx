@@ -1,50 +1,96 @@
 'use client';
 
-import { useState, useEffect } from "react";
+import { useState, useEffect } from 'react';
+import { cn } from '@/lib/utils';
 
 type AnimatedRolesProps = {
   roles: string[];
 };
 
 export default function AnimatedRoles({ roles }: AnimatedRolesProps) {
-  const [index, setIndex] = useState(0);           // current role index
-  const [typedText, setTypedText] = useState(""); // current text displayed
-  const [isDeleting, setIsDeleting] = useState(false); // are we deleting letters?
+  const [currentRoleIndex, setCurrentRoleIndex] = useState(0);
+  const [animationType, setAnimationType] = useState<'carousel' | 'typewriter'>('carousel');
+  const [typedText, setTypedText] = useState('');
+  const [isDeleting, setIsDeleting] = useState(false);
+  const [typewriterRoleIndex, setTypewriterRoleIndex] = useState(0);
 
+  // Effect for the initial carousel animation
   useEffect(() => {
-    const currentRole = roles[index];
-    const speed = isDeleting ? 50 : 120; // delete faster than type
+    if (animationType !== 'carousel') return;
+
+    const carouselTimer = setTimeout(() => {
+      if (currentRoleIndex < roles.length - 1) {
+        setCurrentRoleIndex((prev) => prev + 1);
+      } else {
+        // After one full loop, switch to typewriter
+        setAnimationType('typewriter');
+      }
+    }, 2000); // Time each role is shown in carousel
+
+    return () => clearTimeout(carouselTimer);
+  }, [animationType, currentRoleIndex, roles.length]);
+
+  // Effect for the typewriter animation
+  useEffect(() => {
+    if (animationType !== 'typewriter') return;
+
+    const currentRole = roles[typewriterRoleIndex];
+    const typingSpeed = 120;
+    const deletingSpeed = 50;
+    const pauseDuration = 1200;
 
     const timer = setTimeout(() => {
       if (!isDeleting) {
-        // Typing forward
-        setTypedText(currentRole.slice(0, typedText.length + 1));
-
-        if (typedText.length + 1 === currentRole.length) {
-          // Word fully typed, pause then start deleting
-          setTimeout(() => setIsDeleting(true), 800); // pause before deleting
+        // Typing
+        if (typedText.length < currentRole.length) {
+          setTypedText(currentRole.substring(0, typedText.length + 1));
+        } else {
+          // Pause before deleting
+          setTimeout(() => setIsDeleting(true), pauseDuration);
         }
       } else {
         // Deleting
-        setTypedText(currentRole.slice(0, typedText.length - 1));
-
-        if (typedText.length === 0) {
-          // Finished deleting, move to next role
+        if (typedText.length > 0) {
+          setTypedText(currentRole.substring(0, typedText.length - 1));
+        } else {
+          // Move to the next role and start typing again
           setIsDeleting(false);
-          setIndex((prev) => (prev + 1) % roles.length);
+          setTypewriterRoleIndex((prev) => (prev + 1) % roles.length);
         }
       }
-    }, speed);
+    }, isDeleting ? deletingSpeed : typingSpeed);
 
     return () => clearTimeout(timer);
-  }, [typedText, isDeleting, index, roles]);
+  }, [animationType, typedText, isDeleting, typewriterRoleIndex, roles]);
+  
+
+  const typewriterContent = (
+    <span className="typewriter-text text-[#386a43]">
+      {typedText}
+      <span className="typewriter-cursor">|</span>
+    </span>
+  );
 
   return (
-    <div className="relative h-[1.2em] overflow-hidden inline-block">
-      <span className="inline-block font-headline text-[#386a43]">
-        {typedText}
-        <span className="typewriter-cursor text-[#386a43]">|</span>
-      </span>
+    <div
+      className={cn(
+        'relative h-[1.5em] overflow-hidden inline-block align-bottom font-headline'
+      )}
+    >
+      {animationType === 'carousel' ? (
+        <div
+          className="flex flex-col transition-transform duration-700 ease-in-out"
+          style={{ transform: `translateY(-${currentRoleIndex * 1.5}em)` }}
+        >
+          {roles.map((role, i) => (
+            <span key={i} className="inline-block h-[1.5em] text-[#386a43]">
+              {role}
+            </span>
+          ))}
+        </div>
+      ) : (
+        typewriterContent
+      )}
     </div>
   );
 }
