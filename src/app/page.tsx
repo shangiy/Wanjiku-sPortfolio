@@ -1,3 +1,4 @@
+
 import Image from 'next/image';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
@@ -26,12 +27,12 @@ export default function Home() {
         </div>
 
         {/* CONTENT */}
-        <div className="relative z-10 flex flex-col h-full p-8 sm:p-12 lg:p-16 lg:w-3/4">
+        <div className="relative z-10 flex flex-col flex-grow h-full p-8 sm:p-12 lg:p-16 lg:w-3/4">
           <Nav />
 
           <div className="flex-grow flex flex-col justify-center mt-32 md:mt-48">
             <div className="lg:w-2/3">
-              <h1 className="font-headline text-3xl sm:text-5xl lg:text-6xl leading-tight">
+              <h1 className="font-headline text-3xl sm:text-4xl lg:text-5xl leading-tight">
                 Hi, My name is Wanjiku.
               </h1>
 
@@ -69,6 +70,8 @@ export default function Home() {
             </div>
           </div>
         </div>
+         {/* Green bottom bar */}
+         <div className="h-7 w-full bg-primary relative z-20"></div>
       </div>
 
       {/* ABOUT SECTION */}
