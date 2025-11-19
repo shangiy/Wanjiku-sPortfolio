@@ -26,7 +26,7 @@ const blogPosts: BlogPost[] = [
     id: '2',
     slug: 'crafting-compelling-social-narratives',
     title: 'Beyond the Feed: Crafting Compelling Social Narratives',
-    date: 'February 28, 2024',
+    date: 'February 28, 2025',
     excerpt: 'A guide to moving beyond simple posts and building a brand story that resonates with your audience.',
     content: `<p>Effective social media management is no longer about posting pretty pictures. It's about storytelling. To truly capture an audience's attention, brands and individuals must craft compelling narratives that unfold across multiple posts, stories, and platforms. This means thinking like a writer, with a beginning, middle, and end to your campaigns.</p><p>Start by defining your core message. What is the one thing you want your audience to feel or understand? Then, break that message down into smaller, digestible pieces of content. Use a mix of formats—video, carousels, long-form captions—to keep your narrative fresh and engaging. The goal is to create a cohesive world that your followers want to be a part of, transforming passive scrollers into an active, invested community.</p>`,
     imageUrl: PlaceHolderImages.find((img) => img.id === 'blog-2')?.imageUrl ?? '',
