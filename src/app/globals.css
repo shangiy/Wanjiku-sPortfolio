@@ -16,8 +16,8 @@
     --secondary-foreground: 24 9.8% 10%;
     --muted: 60 4.8% 95.9%;
     --muted-foreground: 25 5.3% 44.7%;
-    --accent: 40 29% 62%; /* Warm Beige #C1A97B */
-    --accent-foreground: 24 9.8% 10%;
+    --accent: 102 21% 23%; /* New Green #31452a */
+    --accent-foreground: 60 9.1% 97.8%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 60 9.1% 97.8%;
     --border: 40 10% 85%;
@@ -44,8 +44,8 @@
     --secondary-foreground: 60 9.1% 97.8%;
     --muted: 12 6.5% 15.1%;
     --muted-foreground: 24 5.4% 63.9%;
-    --accent: 40 29% 72%;
-    --accent-foreground: 24 9.8% 10%;
+    --accent: 102 15% 28%;
+    --accent-foreground: 60 9.1% 97.8%;
     --destructive: 0 62.8% 30.6%;
     --destructive-foreground: 60 9.1% 97.8%;
     --border: 12 6.5% 15.1%;
