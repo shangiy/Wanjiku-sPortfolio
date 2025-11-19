@@ -20,7 +20,7 @@ export function ArtCurationCarousel() {
   const [count, setCount] = React.useState(0);
   
   const plugin = React.useRef(
-    Autoplay({ delay: 3000, stopOnInteraction: true })
+    Autoplay({ delay: 3000, stopOnInteraction: false })
   )
 
   React.useEffect(() => {
