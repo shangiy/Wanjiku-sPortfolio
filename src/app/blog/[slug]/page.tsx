@@ -1,5 +1,5 @@
 'use client';
-import { notFound, usePathname } from 'next/navigation';
+import { notFound } from 'next/navigation';
 import Image from 'next/image';
 import { blogPosts } from '@/lib/data';
 import Nav from '@/components/Nav';
