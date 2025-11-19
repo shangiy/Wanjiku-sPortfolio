@@ -1,39 +1,25 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
 import Nav from '@/components/Nav';
 import AnimatedRoles from '@/components/AnimatedRoles';
-import { blogPosts } from '@/lib/data';
-import { Leaf, Sparkles, Gem } from 'lucide-react';
 import { FeaturedWorkCarousel } from '@/components/FeaturedWorkCarousel';
 import { ArtCurationCarousel } from '@/components/ArtCurationCarousel';
-
-const ICONS = {
-  '1': Leaf,
-  '2': Gem,
-  '3': Sparkles,
-  '4': Leaf, // fallback
-};
+import { AnimatedStats } from '@/components/AnimatedStats';
 
 export default function Home() {
-  const aboutImage = PlaceHolderImages.find(
-    (img) => img.id === 'about-portrait'
-  );
-
-  const featuredPosts = blogPosts.slice(0, 3).map((post, index) => ({
-    ...post,
-    Icon: ICONS[(index + 1).toString() as keyof typeof ICONS] || Leaf,
-  }));
+  const aboutImage =
+    'https://images.unsplash.com/photo-1613574714687-c33b9e90200d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxhcnRpc3QlMjBzdHVkaW98ZW58MHx8fHwxNzYyMzY1NjYxfDA&ixlib=rb-4.1.0&q=80&w=1080';
 
   return (
     <div className="overflow-x-hidden">
       <div className="relative min-h-screen bg-primary text-primary-foreground">
-        <div className="flex flex-col md:flex-row min-h-screen">
-          <div className="w-full md:w-1/2 flex flex-col p-8 sm:p-12 lg:p-16">
-            <Nav />
-            <div className="flex-grow flex flex-col justify-center my-12 md:my-0">
-               <h1 className="font-headline text-4xl sm:text-5xl lg:text-6xl leading-tight">
+        <div className="flex flex-col min-h-screen">
+          <Nav />
+          <div className="flex-grow flex items-center">
+            <div className="w-full lg:w-1/2 flex flex-col p-8 sm:p-12 lg:p-16">
+              <div className="flex-grow flex flex-col justify-center my-12 md:my-0">
+                <h1 className="font-headline text-4xl sm:text-5xl lg:text-6xl leading-tight">
                   Hi, My name is Wanjiku.
                 </h1>
                 <div className="font-headline text-4xl sm:text-5xl lg:text-6xl leading-tight mt-2 flex items-center">
@@ -65,21 +51,21 @@ export default function Home() {
                 >
                   <Link href="/about">Explore</Link>
                 </Button>
-            </div>
-          </div>
-          <div className="w-full md:w-1/2 relative">
-            <div className="md:absolute md:inset-0 md:pl-8 lg:pl-12">
-              <div className="relative h-full w-full pb-[0.75cm] md:pb-0">
-                <Image
-                  src="/landingpage.png"
-                  alt="A journal with a pen on top of it."
-                  fill
-                  className="object-cover h-full w-full"
-                  priority
-                />
               </div>
             </div>
           </div>
+          <div className="absolute top-0 right-0 h-full w-full lg:w-1/2">
+            <div className="relative h-full w-full">
+              <Image
+                src="/landingpage.png"
+                alt="A journal with a pen on top of it."
+                fill
+                className="object-cover h-full w-full"
+                priority
+              />
+            </div>
+          </div>
+          <div className="absolute bottom-0 left-0 w-full h-[0.75cm] bg-primary"></div>
         </div>
       </div>
       <section className="bg-background py-16 sm:py-24 lg:py-32">
@@ -119,12 +105,12 @@ export default function Home() {
             <div className="w-full md:w-1/2">
               {aboutImage && (
                 <Image
-                  src={aboutImage.imageUrl}
-                  alt={aboutImage.description}
+                  src={aboutImage}
+                  alt="An artist's studio with paints and canvases."
                   width={600}
                   height={800}
                   className="rounded-lg object-cover w-full h-auto shadow-xl"
-                  data-ai-hint={aboutImage.imageHint}
+                  data-ai-hint="artist studio"
                 />
               )}
             </div>
@@ -135,16 +121,16 @@ export default function Home() {
       <section className="bg-background py-16 sm:py-24 lg:py-32">
         <div className="flex justify-start">
           <div className="w-full md:w-3/4 bg-primary text-primary-foreground p-8 sm:p-12 lg:p-16 rounded-tr-3xl">
-             <h2 className="font-headline text-3xl sm:text-4xl uppercase">
+            <h2 className="font-headline text-3xl sm:text-4xl uppercase">
               FROM MY BLOG
             </h2>
-            <div className='mt-12'>
+            <div className="mt-12">
               <FeaturedWorkCarousel />
             </div>
           </div>
         </div>
       </section>
-       <section className="bg-background py-16 sm:py-24 lg:py-32">
+      <section className="bg-background py-16 sm:py-24 lg:py-32">
         <div className="flex justify-end">
           <div className="w-full md:w-3/4 bg-primary text-primary-foreground p-8 sm:p-12 lg:p-16 rounded-tl-3xl">
             <h2 className="font-headline text-3xl sm:text-4xl">
@@ -156,6 +142,7 @@ export default function Home() {
           </div>
         </div>
       </section>
+      <AnimatedStats />
     </div>
   );
 }

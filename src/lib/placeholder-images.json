@@ -51,7 +51,7 @@
     {
       "id": "featured-2",
       "description": "A pair of colorful pastel sneakers.",
-      "imageUrl": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb2xvcmZ1bCUyMHNuZWFrZXJzfGVufDB8fHx8fDE3MjU4MjI5MjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb2xvcmZ1bCUyMHNuZWFrZXJzfGVufDB8fHx8fDE3MjU4MjI5MjF8MA&ixlib*rb-4.1.0&q=80&w=1080",
       "imageHint": "colorful sneakers"
     },
     {
@@ -83,6 +83,12 @@
       "description": "A sleek modern sculpture in a minimalist room.",
       "imageUrl": "https://images.unsplash.com/photo-1507914041792-749449a7a6a4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBzY3VscHR1cmV8ZW58MHx8fHwxNzI1ODQ0OTMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "modern sculpture"
+    },
+    {
+      "id": "stats-bg",
+      "description": "A dark, starry night sky, perfect for a background.",
+      "imageUrl": "https://images.unsplash.com/photo-1506443432602-ac2fcd6f54e0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzdGFycnklMjBuaWdodCUyMHNreXxlbnwwfHx8fDE3MjU5MjA0OTR8MA&ixlib=rb-4.1.0&q=80&w=1920",
+      "imageHint": "starry night"
     }
   ]
 }
