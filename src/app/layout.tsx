@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { Toaster } from '@/components/ui/toaster';
 import './globals.css';
 import { Analytics } from '@vercel/analytics/react';
+import ScrollToTopButton from '@/components/ScrollToTopButton';
 
 export const metadata: Metadata = {
   title: "Wanjiku's Quill",
@@ -31,6 +32,7 @@ export default function RootLayout({
         {children}
         <Toaster />
         <Analytics />
+        <ScrollToTopButton />
       </body>
     </html>
   );

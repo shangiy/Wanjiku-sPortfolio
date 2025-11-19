@@ -1,4 +1,4 @@
-"use client";
+'use client';
 
 import { useState, useEffect } from "react";
 
@@ -7,68 +7,44 @@ type AnimatedRolesProps = {
 };
 
 export default function AnimatedRoles({ roles }: AnimatedRolesProps) {
-  const [index, setIndex] = useState(0);
-  const [effect, setEffect] = useState(0); 
-  const [typedText, setTypedText] = useState("");
-
-  const nextEffect = () => setEffect((prev) => (prev + 1) % 4);
+  const [index, setIndex] = useState(0);           // current role index
+  const [typedText, setTypedText] = useState(""); // current text displayed
+  const [isDeleting, setIsDeleting] = useState(false); // are we deleting letters?
 
   useEffect(() => {
-    let typingInterval: ReturnType<typeof setInterval> | null = null;
+    const currentRole = roles[index];
+    const speed = isDeleting ? 50 : 120; // delete faster than type
 
-    if (effect === 3) {
-      setTypedText("");
-      let i = 0;
-      typingInterval = setInterval(() => {
-        setTypedText(roles[index].slice(0, i + 1));
-        i++;
-        if (i === roles[index].length) {
-          if (typingInterval) clearInterval(typingInterval);
+    const timer = setTimeout(() => {
+      if (!isDeleting) {
+        // Typing forward
+        setTypedText(currentRole.slice(0, typedText.length + 1));
+
+        if (typedText.length + 1 === currentRole.length) {
+          // Word fully typed, pause then start deleting
+          setTimeout(() => setIsDeleting(true), 800); // pause before deleting
         }
-      }, 80);
-    }
+      } else {
+        // Deleting
+        setTypedText(currentRole.slice(0, typedText.length - 1));
 
-    return () => {
-      if (typingInterval) clearInterval(typingInterval);
-    };
-  }, [index, effect, roles]);
+        if (typedText.length === 0) {
+          // Finished deleting, move to next role
+          setIsDeleting(false);
+          setIndex((prev) => (prev + 1) % roles.length);
+        }
+      }
+    }, speed);
 
-  useEffect(() => {
-    const interval = setInterval(() => {
-      nextEffect();
-      setIndex((prev) => (prev + 1) % roles.length);
-    }, 3000);
-
-    return () => clearInterval(interval);
-  }, [roles.length]);
-
-  const getAnimationClass = () => {
-    switch (effect) {
-      case 0: return "animate-fade-slide";
-      case 1: return "animate-flip-3d";
-      case 2: return "animate-dissolve";
-      case 3: return ""; 
-      default: return "";
-    }
-  };
+    return () => clearTimeout(timer);
+  }, [typedText, isDeleting, index, roles]);
 
   return (
     <div className="relative h-[1.2em] overflow-hidden inline-block">
-
-      {/* TYPEWRITER EFFECT */}
-      {effect === 3 ? (
-        <span className="inline-block font-headline text-[#386a43] typewriter-text">
-          {typedText}
-          <span className="typewriter-cursor text-[#386a43]">|</span>
-        </span>
-      ) : (
-        <span
-          key={index}
-          className={`inline-block font-headline text-[#386a43] ${getAnimationClass()}`}
-        >
-          {roles[index]}
-        </span>
-      )}
+      <span className="inline-block font-headline text-[#386a43]">
+        {typedText}
+        <span className="typewriter-cursor text-[#386a43]">|</span>
+      </span>
     </div>
   );
 }
