@@ -12,11 +12,16 @@ import {
 import { Card, CardContent } from '@/components/ui/card';
 import { artCurationWork } from '@/lib/data-featured';
 import { cn } from '@/lib/utils';
+import Autoplay from "embla-carousel-autoplay"
 
 export function ArtCurationCarousel() {
   const [api, setApi] = React.useState<CarouselApi>();
   const [current, setCurrent] = React.useState(0);
   const [count, setCount] = React.useState(0);
+  
+  const plugin = React.useRef(
+    Autoplay({ delay: 3000, stopOnInteraction: true })
+  )
 
   React.useEffect(() => {
     if (!api) {
@@ -38,6 +43,9 @@ export function ArtCurationCarousel() {
   return (
     <Carousel
       setApi={setApi}
+      plugins={[plugin.current]}
+      onMouseEnter={plugin.current.stop}
+      onMouseLeave={plugin.current.reset}
       opts={{
         align: 'start',
         loop: true,
@@ -48,12 +56,13 @@ export function ArtCurationCarousel() {
         {artCurationWork.map((item) => (
           <CarouselItem key={item.id} className="md:basis-1/2">
             <Card className="bg-transparent border-none text-white overflow-hidden group">
-              <div className="relative aspect-[4/3]">
+              <div className="relative aspect-[4/3] rounded-lg overflow-hidden">
+                 <div className="absolute inset-0 z-20 transition-all duration-300 rounded-lg group-hover:shadow-[0_0_25px_5px_hsl(var(--accent)/0.7)]"></div>
                 <Image
                   src={item.imageUrl}
                   alt={item.title}
                   fill
-                  className="object-cover rounded-lg"
+                  className="object-cover rounded-lg transition-transform duration-300 group-hover:scale-105"
                   data-ai-hint={item.imageHint}
                 />
               </div>
@@ -63,7 +72,7 @@ export function ArtCurationCarousel() {
                   href="#"
                   className="font-body text-sm text-white/80 hover:text-white"
                 >
-                  View Collection
+                  View
                 </Link>
               </CardContent>
             </Card>
