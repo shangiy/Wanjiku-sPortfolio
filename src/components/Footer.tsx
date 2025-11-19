@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
-import { Mail, MapPin, Facebook, Twitter, Instagram, Linkedin } from 'lucide-react';
+import { Mail, MapPin, Facebook, Instagram, Linkedin } from 'lucide-react';
+import { XIcon } from './XIcon';
 
 export default function Footer() {
   return (
@@ -22,7 +23,9 @@ export default function Footer() {
             </p>
             <div className="flex items-center gap-2">
               <Link href="#" className="hover:text-white transition-colors"><Facebook size={20} /></Link>
-              <Link href="#" className="hover:text-white transition-colors"><Twitter size={20} /></Link>
+              <Link href="#" className="hover:text-white transition-colors">
+                <XIcon className="h-5 w-5" />
+              </Link>
               <Link href="#" className="hover:text-white transition-colors"><Instagram size={20} /></Link>
               <Link href="#" className="hover:text-white transition-colors"><Linkedin size={20} /></Link>
             </div>

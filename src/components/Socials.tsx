@@ -1,6 +1,7 @@
-import { Instagram, Twitter, Linkedin } from 'lucide-react';
+import { Instagram, Linkedin } from 'lucide-react';
 import Link from 'next/link';
 import { Button } from './ui/button';
+import { XIcon } from './XIcon';
 
 export default function Socials() {
   return (
@@ -12,7 +13,7 @@ export default function Socials() {
       </Button>
       <Button variant="ghost" size="icon" asChild>
         <Link href="#" aria-label="Twitter">
-          <Twitter className="h-5 w-5 text-foreground/60 hover:text-foreground transition-colors" />
+          <XIcon className="h-5 w-5 text-foreground/60 hover:text-foreground transition-colors" />
         </Link>
       </Button>
       <Button variant="ghost" size="icon" asChild>
