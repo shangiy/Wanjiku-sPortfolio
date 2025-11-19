@@ -23,6 +23,7 @@ export default function AnimatedRoles({ roles }: AnimatedRolesProps) {
         setCurrentRoleIndex((prev) => prev + 1);
       } else {
         // After one full loop, switch to typewriter
+        setCurrentRoleIndex(0); // Reset for next carousel cycle
         setAnimationType('typewriter');
       }
     }, 2000); // Time each role is shown in carousel
@@ -53,9 +54,17 @@ export default function AnimatedRoles({ roles }: AnimatedRolesProps) {
         if (typedText.length > 0) {
           setTypedText(currentRole.substring(0, typedText.length - 1));
         } else {
-          // Move to the next role and start typing again
+          // Finished deleting, move to the next role
           setIsDeleting(false);
-          setTypewriterRoleIndex((prev) => (prev + 1) % roles.length);
+          const nextRoleIndex = (typewriterRoleIndex + 1);
+
+          if (nextRoleIndex < roles.length) {
+             setTypewriterRoleIndex(nextRoleIndex);
+          } else {
+            // Completed typewriter cycle, switch back to carousel
+            setTypewriterRoleIndex(0);
+            setAnimationType('carousel');
+          }
         }
       }
     }, isDeleting ? deletingSpeed : typingSpeed);
