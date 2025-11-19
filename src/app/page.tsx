@@ -13,13 +13,13 @@ export default function Home() {
     <div className="overflow-x-hidden">
       <div className="flex flex-col lg:flex-row min-h-screen">
         <div className="w-full lg:w-1/2 bg-primary text-primary-foreground">
-          <div className="flex flex-col min-h-screen p-8 sm:p-12 lg:p-16">
+          <div className="flex flex-col min-h-screen p-8 sm:p-12 lg:p-16 ">
             <Nav />
-            <div className="flex-grow flex flex-col justify-center my-12 md:my-0">
-              <h1 className="font-headline text-4xl sm:text-5xl lg:text-6xl leading-tight">
+            <div className="flex-grow flex flex-col justify-center my-12 md:my-0 pt-24">
+              <h1 className="font-headline text-3xl sm:text-5xl lg:text-6xl leading-tight ">
                 Hi, My name is Wanjiku.
               </h1>
-              <div className="font-headline text-4xl sm:text-5xl lg:text-6xl leading-tight mt-2 flex items-center">
+              <div className="font-headline text-3xl sm:text-5xl lg:text-6xl leading-tight mt-2 flex items-center">
                 I am a 
                 <AnimatedRoles
                   roles={['Art Curator', 'Writer', 'Social Media Manager']}
@@ -39,7 +39,7 @@ export default function Home() {
                   the everyday. Here, the poetic meets the practical, and style
                   becomes a language of its own.
                 </p>
-                <p>This is not just a website—it’s an experience. ✨</p>
+                <p>This is not just a website—it’s an experience. 🌿✨</p>
               </div>
               <Button
                 asChild
