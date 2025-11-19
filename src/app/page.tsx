@@ -77,13 +77,13 @@ export default function Home() {
                 <Link href="/about">Read More</Link>
               </Button>
             </div>
-            <div className="w-full h-auto">
+            <div className="w-full h-auto flex items-center justify-center">
               <Image 
                 src="/Wanjiku.png"
                 alt="A portrait of Wanjiku smiling, sitting outdoors under a tree with a book."
                 width={600}
                 height={800}
-                className="rounded-lg shadow-xl object-cover w-full h-full"
+                className="rounded-lg shadow-xl object-cover w-auto h-auto max-h-[800px] max-w-full"
                 data-ai-hint="woman smiling book"
               />
             </div>
