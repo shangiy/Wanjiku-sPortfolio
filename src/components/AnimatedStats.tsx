@@ -13,25 +13,30 @@ const stats = [
 
 function AnimatedNumber({ value }: { value: number }) {
   const [currentValue, setCurrentValue] = useState(0);
-  const { ref, inView } = useInView({ triggerOnce: true, threshold: 0.5 });
+  const { ref, inView } = useInView({ threshold: 0.5 });
 
   useEffect(() => {
-    if (!inView) return;
+    if (inView) {
+      const duration = 2000;
+      const startTime = performance.now();
 
-    const duration = 2000;
-    const startTime = performance.now();
+      const animate = (currentTime: number) => {
+        const elapsedTime = currentTime - startTime;
+        const progress = Math.min(elapsedTime / duration, 1);
+        const easedProgress = 1 - Math.pow(1 - progress, 3); // easeOutCubic
 
-    const animate = (currentTime: number) => {
-      const elapsedTime = currentTime - startTime;
-      const progress = Math.min(elapsedTime / duration, 1);
-      const easedProgress = 1 - Math.pow(1 - progress, 3); // easeOutCubic
+        setCurrentValue(Math.floor(easedProgress * value));
 
-      setCurrentValue(Math.floor(easedProgress * value));
+        if (progress < 1) {
+          requestAnimationFrame(animate);
+        }
+      };
 
-      if (progress < 1) requestAnimationFrame(animate);
-    };
-
-    requestAnimationFrame(animate);
+      requestAnimationFrame(animate);
+    } else {
+      // Reset when not in view
+      setCurrentValue(0);
+    }
   }, [inView, value]);
 
   return (
