@@ -57,13 +57,13 @@
     {
       "id": "featured-3",
       "description": "The aurora borealis over a dark landscape.",
-      "imageUrl": "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhdXJvcmElMjBib3JlYWxpc3xlbnwwfHx8fDE3MjU4MjI5NjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhdXJvcmElMjBib3JlYWxpc3xlbnwwfHx8fDE3MjU4MjI5NjR8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "aurora borealis"
     },
     {
       "id": "featured-4",
       "description": "A vibrant and colorful galaxy.",
-      "imageUrl": "https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzdGFycnklMjBnYWxheHl8ZW58MHx8fHwxNzI1ODIzMDEwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzdGFycnklMjBnYWxheHl8ZW58MHx8fHwxNzI1ODIzMDEwfDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "starry galaxy"
     },
     {
@@ -86,9 +86,9 @@
     },
     {
       "id": "stats-bg",
-      "description": "A dark, starry night sky, perfect for a background.",
-      "imageUrl": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwYXJhbGxheCUyMGJhY2tncm91bmR8ZW58MHx8fHwxNzI1OTIxODAyfDA&ixlib=rb-4.1.0&q=80&w=1920",
-      "imageHint": "parallax background"
+      "description": "A dark, starry night sky with a parallax effect.",
+      "imageUrl": "https://images.unsplash.com/photo-1462331940025-496dfbfc7564?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwYXJhbGxheCUyMHNwYWNlfGVufDB8fHx8MTcyNjI4MTM3N3ww&ixlib=rb-4.1.0&q=80&w=1920",
+      "imageHint": "parallax space"
     }
   ]
 }
