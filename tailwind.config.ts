@@ -103,12 +103,18 @@ export default {
           from: { transform: 'translateY(0)', opacity: '1' },
           to: { transform: 'translateY(-100%)', opacity: '0' },
         },
+         scroll: {
+          to: {
+            transform: 'translate(calc(-50% - 1rem))',
+          },
+        },
       },
       animation: {
         'accordion-down': 'accordion-down 0.2s ease-out',
         'accordion-up': 'accordion-up 0.2s ease-out',
         'scroll-up-in': 'scroll-up-in 0.5s ease-out forwards',
         'scroll-up-out': 'scroll-up-out 0.5s ease-in forwards',
+        scroll: 'scroll 40s linear infinite',
       },
       typography: (theme: (arg0: string) => any) => ({
         DEFAULT: {

@@ -67,3 +67,15 @@
     @apply bg-background text-foreground;
   }
 }
+
+@layer utilities {
+  @keyframes scroll {
+    to {
+      transform: translate(calc(-50% - 0.5rem));
+    }
+  }
+
+  .glow {
+    box-shadow: 0 0 10px 2px #9333ea, 0 0 20px 5px #9333ea, 0 0 40px 10px #9333ea, 0 0 80px 20px #9333ea;
+  }
+}

@@ -14,6 +14,7 @@ import {
 } from '@/components/ui/carousel';
 import { Leaf, Sparkles, Gem } from 'lucide-react';
 import { Card, CardContent } from '@/components/ui/card';
+import { FeaturedWorkCarousel } from '@/components/FeaturedWorkCarousel';
 
 const ICONS = {
   '1': Leaf,
@@ -33,7 +34,7 @@ export default function Home() {
   }));
 
   return (
-    <div className="overflow-y-auto">
+    <div className="overflow-x-hidden">
       <div className="relative min-h-screen bg-primary text-primary-foreground">
         <Nav />
         <div className="flex flex-col md:flex-row min-h-screen">
@@ -67,7 +68,7 @@ export default function Home() {
                 </div>
                 <Button
                   asChild
-                  className="mt-8 self-start bg-accent text-accent-foreground hover:bg-accent/90 rounded-none"
+                  className="mt-8 self-start bg-accent text-accent-foreground hover:bg-accent/90"
                   size="lg"
                 >
                   <Link href="/about">Explore</Link>
@@ -191,6 +192,16 @@ export default function Home() {
             <CarouselPrevious className="text-white -left-4" />
             <CarouselNext className="text-white -right-4" />
           </Carousel>
+        </div>
+      </section>
+      <section className="bg-primary text-primary-foreground py-16 sm:py-24 lg:py-32">
+        <div className="container mx-auto px-4">
+           <h2 className="font-headline text-3xl sm:text-4xl uppercase">
+            Featured Work
+          </h2>
+        </div>
+        <div className='mt-12'>
+          <FeaturedWorkCarousel />
         </div>
       </section>
     </div>
