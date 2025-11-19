@@ -74,7 +74,7 @@ export default function AnimatedRoles({ roles }: AnimatedRolesProps) {
   return (
     <div
       className={cn(
-        'relative h-[1.5em] overflow-hidden inline-block align-bottom font-headline'
+        'relative h-[1.5em] overflow-hidden inline-block align-baseline font-headline'
       )}
     >
       {animationType === 'carousel' ? (
