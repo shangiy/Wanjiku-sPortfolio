@@ -115,6 +115,7 @@ export default {
         'scroll-up-in': 'scroll-up-in 0.5s ease-out forwards',
         'scroll-up-out': 'scroll-up-out 0.5s ease-in forwards',
         scroll: 'scroll 40s linear infinite',
+        'spin-slow': 'spin 5s linear infinite',
       },
       typography: (theme: (arg0: string) => any) => ({
         DEFAULT: {

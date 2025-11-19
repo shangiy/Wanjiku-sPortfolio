@@ -1,6 +1,6 @@
 import Image from 'next/image';
 import Link from 'next/link';
-import { Mail, MapPin, Facebook, Instagram, Linkedin } from 'lucide-react';
+import { Mail, MapPin, Facebook, Instagram, Linkedin, Globe } from 'lucide-react';
 import { XIcon } from './XIcon';
 
 export default function Footer() {
@@ -27,7 +27,7 @@ export default function Footer() {
           <div className="space-y-4">
             <h3 className="font-headline text-2xl text-white">Quick Links</h3>
             <ul className="space-y-2">
-              <li><Link href="/home" className="hover:text-white transition-colors">Home</Link></li>
+              <li><Link href="/" className="hover:text-white transition-colors">Home</Link></li>
               <li><Link href="/about" className="hover:text-white transition-colors">About</Link></li>
               <li><Link href="/blog" className="hover:text-white transition-colors">My Blog</Link></li>
               <li><Link href="/contact" className="hover:text-white transition-colors">Contact</Link></li>
@@ -44,6 +44,7 @@ export default function Footer() {
               </Link>
               <Link href="#" className="hover:text-white transition-colors"><Instagram size={20} /></Link>
               <Link href="#" className="hover:text-white transition-colors"><Linkedin size={20} /></Link>
+              <Globe size={20} className="animate-spin-slow ml-2" />
             </div>
           </div>
 
