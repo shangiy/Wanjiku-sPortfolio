@@ -16,7 +16,9 @@ export default function Home() {
     <div className="overflow-x-hidden">
       <div className="relative min-h-screen bg-primary text-primary-foreground">
         <div className="flex flex-col min-h-screen">
-          <Nav />
+          <header className="absolute top-0 left-0 w-full p-8 sm:p-12 lg:p-16">
+            <Nav />
+          </header>
           <div className="flex-grow flex items-center">
             <div className="w-full lg:w-1/2 flex flex-col p-8 sm:p-12 lg:p-16">
               <div className="flex-grow flex flex-col justify-center my-12 md:my-0">
