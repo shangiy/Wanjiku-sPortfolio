@@ -2,7 +2,6 @@
 
 import { useState, useEffect, useRef } from 'react';
 import { useInView } from 'react-intersection-observer';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
 import Image from 'next/image';
 import { cn } from '@/lib/utils';
 
@@ -55,7 +54,6 @@ function AnimatedNumber({ value }: { value: number }) {
 }
 
 export function AnimatedStats() {
-  const bgImage = PlaceHolderImages.find((img) => img.id === 'stats-bg');
   const [scrollY, setScrollY] = useState(0);
 
   useEffect(() => {
@@ -70,17 +68,15 @@ export function AnimatedStats() {
 
   return (
     <section className="relative h-[400px] overflow-hidden bg-black text-white">
-      {bgImage && (
-        <Image
-          src={bgImage.imageUrl}
-          alt={bgImage.description}
-          fill
-          className="object-cover"
-          style={{ transform: `translateY(${scrollY * 0.2}px)` }}
-          data-ai-hint={bgImage.imageHint}
-          priority
-        />
-      )}
+      <Image
+        src="/parrallax.png"
+        alt="A dark, starry night sky"
+        fill
+        className="object-cover"
+        style={{ transform: `translateY(${scrollY * 0.2}px)` }}
+        data-ai-hint="parallax space"
+        priority
+      />
       <div className="absolute inset-0 bg-black/50" />
       <div className="relative z-10 flex h-full items-center justify-center">
         <div className="container mx-auto px-4">
