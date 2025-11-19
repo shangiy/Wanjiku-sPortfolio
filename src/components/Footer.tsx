@@ -7,9 +7,9 @@ export default function Footer() {
   return (
     <footer className="bg-primary text-primary-foreground/80">
       <div className="container mx-auto px-4 py-16 sm:py-24 lg:py-32">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
           {/* Column 1: Bio */}
-          <div className="space-y-4">
+          <div className="space-y-4 md:col-span-1 lg:col-span-1">
             <Image
               src="/logo1.png"
               alt="Wanjiku's Quill Logo"
@@ -21,14 +21,6 @@ export default function Footer() {
               A passionate storyteller, art curator, and writer dedicated to
               exploring the intersections of nature, art, and the human spirit.
             </p>
-            <div className="flex items-center gap-2">
-              <Link href="#" className="hover:text-white transition-colors"><Facebook size={20} /></Link>
-              <Link href="#" className="hover:text-white transition-colors">
-                <XIcon className="h-5 w-5" />
-              </Link>
-              <Link href="#" className="hover:text-white transition-colors"><Instagram size={20} /></Link>
-              <Link href="#" className="hover:text-white transition-colors"><Linkedin size={20} /></Link>
-            </div>
           </div>
 
           {/* Column 2: Quick Links */}
@@ -41,8 +33,21 @@ export default function Footer() {
               <li><Link href="/contact" className="hover:text-white transition-colors">Contact</Link></li>
             </ul>
           </div>
+          
+          {/* Column 3: Social Links */}
+          <div className="space-y-4">
+            <h3 className="font-headline text-2xl text-white">Social Links</h3>
+            <div className="flex items-center gap-2">
+              <Link href="#" className="hover:text-white transition-colors"><Facebook size={20} /></Link>
+              <Link href="#" className="hover:text-white transition-colors">
+                <XIcon className="h-5 w-5" />
+              </Link>
+              <Link href="#" className="hover:text-white transition-colors"><Instagram size={20} /></Link>
+              <Link href="#" className="hover:text-white transition-colors"><Linkedin size={20} /></Link>
+            </div>
+          </div>
 
-          {/* Column 3: Get in Touch */}
+          {/* Column 4: Get in Touch */}
           <div className="space-y-4">
             <h3 className="font-headline text-2xl text-white">Get in Touch</h3>
             <ul className="space-y-2">
