@@ -54,11 +54,11 @@ export default function Home() {
         <div className="hidden lg:block lg:w-1/2 relative">
           <Image
             src="/landingpage.png"
-            alt="A woman writing in a notebook in a beautiful, serene outdoor setting."
+            alt="An open book with flowers resting on its pages, set against a tranquil lake backdrop."
             fill
             className="object-cover h-full w-full"
             priority
-            data-ai-hint="woman writing outdoors"
+            data-ai-hint="reading book lake"
           />
         </div>
       </div>
@@ -84,6 +84,7 @@ export default function Home() {
                 width={600}
                 height={800}
                 className="rounded-lg shadow-xl object-cover w-full h-full"
+                data-ai-hint="woman smiling book"
               />
             </div>
           </div>
