@@ -58,8 +58,8 @@ export default function Home() {
           <div className="absolute top-0 right-0 h-full w-full lg:w-1/2">
             <div className="relative h-full w-full">
               <Image
-                src="/landingpage.png"
-                alt="A journal with a pen on top of it."
+                src="/wanjiku.png"
+                alt="A portrait of Wanjiku"
                 fill
                 className="object-cover h-full w-full"
                 priority
