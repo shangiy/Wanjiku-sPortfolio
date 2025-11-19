@@ -6,6 +6,7 @@ import AnimatedRoles from '@/components/AnimatedRoles';
 import { FeaturedWorkCarousel } from '@/components/FeaturedWorkCarousel';
 import { ArtCurationCarousel } from '@/components/ArtCurationCarousel';
 import { AnimatedStats } from '@/components/AnimatedStats';
+import Footer from '@/components/Footer';
 
 export default function Home() {
   const aboutImage =
@@ -143,6 +144,7 @@ export default function Home() {
         </div>
       </section>
       <AnimatedStats />
+      <Footer />
     </div>
   );
 }

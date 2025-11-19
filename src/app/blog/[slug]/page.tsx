@@ -4,6 +4,7 @@ import { blogPosts } from '@/lib/data';
 import type { Metadata } from 'next';
 import Nav from '@/components/Nav';
 import Socials from '@/components/Socials';
+import Footer from '@/components/Footer';
 
 type Props = {
   params: { slug: string };
@@ -63,12 +64,7 @@ export default function BlogPostPage({ params }: Props) {
           />
         </article>
       </main>
-      <footer className="p-8 sm:p-12 lg:p-16 border-t mt-12">
-        <Socials />
-        <p className="text-center text-sm text-foreground/60 mt-8">
-            © {new Date().getFullYear()} Wanjiku's Quill. All rights reserved.
-        </p>
-      </footer>
+      <Footer />
     </div>
   );
 }
