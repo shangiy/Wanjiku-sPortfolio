@@ -13,8 +13,8 @@ export default function Footer() {
             <Image
               src="/logo1.png"
               alt="Wanjiku's Quill Logo"
-              width={150}
-              height={50}
+              width={200}
+              height={67}
               className="object-contain"
             />
             <p className="max-w-xs">
