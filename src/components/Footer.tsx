@@ -2,6 +2,13 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { Mail, MapPin, Facebook, Instagram, Linkedin, Globe } from 'lucide-react';
 import { XIcon } from './XIcon';
+import {
+  Tooltip,
+  TooltipContent,
+  TooltipProvider,
+  TooltipTrigger,
+} from '@/components/ui/tooltip';
+
 
 export default function Footer() {
   return (
@@ -44,7 +51,19 @@ export default function Footer() {
               </Link>
               <Link href="#" className="hover:text-white transition-colors"><Instagram size={20} /></Link>
               <Link href="#" className="hover:text-white transition-colors"><Linkedin size={20} /></Link>
-              <Globe size={20} className="animate-spin-slow ml-2" />
+              <TooltipProvider>
+                <Tooltip>
+                  <TooltipTrigger asChild>
+                    <Link href="#" className="ml-2">
+                       <Globe size={26} className="animate-spin-slow" />
+                       <span className="sr-only">wanjiku'sportfolio.com</span>
+                    </Link>
+                  </TooltipTrigger>
+                  <TooltipContent>
+                    <p>wanjiku'sportfolio.com</p>
+                  </TooltipContent>
+                </Tooltip>
+              </TooltipProvider>
             </div>
           </div>
 
